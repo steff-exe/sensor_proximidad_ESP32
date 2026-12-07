@@ -29,8 +29,6 @@ Barra de progreso en una pantalla LCD 16x2 I2C que se llena a medida que un obje
 | HC-SR04 | Trig | GPIO 25 |
 | HC-SR04 | Echo | GPIO 34 **a través de un divisor de tensión** |
 
-![Esquema del circuito](docs/esquema.png)
-
 ### ¿Por qué un divisor de tensión?
 
 El pin Echo del HC-SR04 entrega **5 V**, pero los pines del ESP32 trabajan a **3,3 V**. Para no dañarlos, la señal pasa por un divisor de tensión formado por tres resistencias de 1 kΩ:
