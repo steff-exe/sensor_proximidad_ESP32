@@ -25,6 +25,8 @@ Barra de progreso en una pantalla LCD 16x2 I2C que se llena a medida que un obje
 | HC-SR04 | Trig | GPIO 25 |
 | HC-SR04 | Echo | GPIO 34 **a través de un divisor de tensión** |
 
+[Ver esquema del circuito (PDF)](docs/esquema.pdf)
+
 ### ¿Por qué un divisor de tensión?
 
 El pin Echo del HC-SR04 entrega **5 V**, pero los pines del ESP32 trabajan a **3,3 V**. Para no dañarlos, la señal pasa por un divisor de tensión formado por tres resistencias de 1 kΩ:
@@ -44,7 +46,7 @@ V_salida = 5 V × 2 kΩ / (1 kΩ + 2 kΩ) ≈ **3,3 V**
 ├── lib/
 │   └── lcd_i2c.py   Driver de la pantalla LCD I2C
 └── docs/
-    └── esquema.png  Esquema del circuito
+    └── esquema.pdf  Esquema del circuito
 ```
 
 ## Instalación
