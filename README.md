@@ -70,7 +70,7 @@ V_salida = 5 V × 2 kΩ / (1 kΩ + 2 kΩ) ≈ **3,3 V**
 ## Cómo funciona
 
 1. **Medición:** el ESP32 envía un pulso de 10 µs por Trig. El sensor emite un ultrasonido y mantiene Echo en alto mientras el eco vuelve. Con `time_pulse_us` se mide ese tiempo y se convierte a centímetros:
-   `distancia = tiempo × 0,0343 / 2` (velocidad del sonido, ida y vuelta).
+   `distancia = tiempo * 0,0343 / 2` (velocidad del sonido, ida y vuelta).
 2. **Filtrado:** una media móvil exponencial suaviza las lecturas para que la barra no tiemble por el ruido del sensor.
 3. **Barra de 80 niveles:** cada celda de la LCD tiene 5 columnas de píxeles. Se crean 5 caracteres personalizados (de 1 a 5 columnas rellenas), de modo que las 16 celdas permiten 16 × 5 = 80 niveles en lugar de solo 16.
 
