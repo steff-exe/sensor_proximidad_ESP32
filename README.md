@@ -2,12 +2,6 @@
 
 Barra de progreso en una pantalla LCD 16x2 I2C que se llena a medida que un objeto se acerca a un sensor ultrasónico HC-SR04. En la fila superior se muestra la distancia en centímetros y en la inferior una barra de **80 niveles** que se mueve de forma suave al acercar o alejar la mano.
 
-
-
-
-
----
-
 ## Componentes
 
 | Componente | Cantidad |
